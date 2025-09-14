@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://drthiagomariano.github.io/dr-thiago-mariano/sitemap.xml
